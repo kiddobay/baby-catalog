@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Admin Panel - Add Product</h2>
+
+<input id="code" placeholder="Product Code (numbers only)">
+<select id="category">
+    <option value="body">Body Suit</option>
+    <option value="sleep">Sleep Suit</option>
+</select>
+
+<select id="age">
+    <option value="newborn">Newborn</option>
+    <option value="0-3">0-3</option>
+    <option value="3-6">3-6</option>
+    <option value="6-9">6-9</option>
+</select>
+
+<input id="price" placeholder="Price">
+<input id="shipping" placeholder="Shipping">
+<input id="image" placeholder="Image URL">
+
+<label>
+    <input type="checkbox" id="sold"> Sold Out
+</label>
+
+<button onclick="addProduct()">Add Product</button>
+
+<script src="admin.js"></script>
+</body>
+</html>
